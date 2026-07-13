@@ -24,7 +24,10 @@ if(ASYNC_FORGE_ENABLE_COVERAGE)
 endif()
 
 add_library(async_forge_core
-    src/logging.cpp
+        src/Command.cpp
+        src/CommandProcessor.cpp
+        src/KeyValueStore.cpp
+        src/Logging.cpp
 )
 
 target_include_directories(async_forge_core
